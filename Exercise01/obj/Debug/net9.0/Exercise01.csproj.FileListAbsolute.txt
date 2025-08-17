@@ -1,0 +1,14 @@
+/Users/macbook/Desktop/Exercise01/bin/Debug/net9.0/Exercise01
+/Users/macbook/Desktop/Exercise01/bin/Debug/net9.0/Exercise01.deps.json
+/Users/macbook/Desktop/Exercise01/bin/Debug/net9.0/Exercise01.runtimeconfig.json
+/Users/macbook/Desktop/Exercise01/bin/Debug/net9.0/Exercise01.dll
+/Users/macbook/Desktop/Exercise01/bin/Debug/net9.0/Exercise01.pdb
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.AssemblyInfo.cs
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.dll
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/refint/Exercise01.dll
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.pdb
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/Exercise01.genruntimeconfig.cache
+/Users/macbook/Desktop/Exercise01/obj/Debug/net9.0/ref/Exercise01.dll
